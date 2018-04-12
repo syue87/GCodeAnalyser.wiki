@@ -16,4 +16,4 @@
 * Shift Print.
 * Rotate print to have most lines going diagonal to improve speed.
 
-Donation towards making the new version is appreciated!
+**Donation towards making the new version is appreciated!**
