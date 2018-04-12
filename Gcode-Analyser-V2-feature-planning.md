@@ -6,7 +6,12 @@
 * Account time for heating
 ### Improved viewer
 * Possibly in 3D if I can get it to work with a reasonable FPS.
-### Per layer Statistics
+### More statistics
+* More statistics such as price estimation based on print time and filament usage.
+### Per layer statistics
 * Report all the existing statistics on a per layer basis.
 ### Multi extrusion support
+* Support multi extrusion in simulation and viewer
 ### Gcode modification/optimization
+* Shift Print.
+* Rotate print to have most lines going diagonal to improve speed.
